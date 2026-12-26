@@ -15,7 +15,7 @@
 
 ## 二、RoboMaster 2026 雷达无线电代表性开源仓库
 
-> 本地已归档镜像位于 `E:\SDR27\Docs\External_Refs\`（标注 `本地` 者）。
+> 本地已归档镜像位于 `$RM27_ASSETS_ROOT/Docs/External_Refs/`（标注 `本地` 者）。
 
 | 项目 / 战队 | 架构与核心亮点 | 风险与借鉴策略 |
 | --- | --- | --- |

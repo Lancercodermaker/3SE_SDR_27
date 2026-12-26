@@ -1,1 +1,49 @@
-﻿
+﻿# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & local env
+.venv/
+venv/
+.env
+*.local.yaml
+
+# C/C++ / GNU Radio OOT build artifacts
+build_*/
+CMakeFiles/
+CMakeCache.txt
+*.so
+*.dylib
+*.dll
+*.o
+
+# Large raw IQ waveforms & EM field dumps
+*.c64
+*.fc32
+*.raw
+*.bin
+*.iq
+*.csx
+*.vtr
+*.h5
+openems_run/
+
+# Keep small baseline profiling reports tracked
+!rf_sim/profiling/reports/
+!rf_sim/profiling/reports/*.json
+!rf_sim/profiling/reports/*.md
+!rf_sim/profiling/reports/*.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

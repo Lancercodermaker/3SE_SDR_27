@@ -1,0 +1,67 @@
+profile_id: rm26_433_dual_rx_split
+phase: B
+mode: dual_rx_split
+source_type: iio_ldsdr
+device_uri: "ip:192.168.3.10"
+tx_enabled: false
+
+sample_rate_hz: 4000000
+rx_rf_bandwidth_hz: 3600000
+lo_offset_hz: 400000
+buffer_size: 65536
+full_scale: 1.0
+clip_threshold_ratio: 0.98
+clip_alarm_pct: 0.5
+
+rx_channels:
+  - index: 0
+    enabled: true
+    gain_control_mode: manual
+    hardwaregain_db: 12.0
+    role: jammer_wideband
+  - index: 1
+    enabled: true
+    gain_control_mode: manual
+    hardwaregain_db: 45.0
+    role: info_narrowband_or_diversity
+    external_bpf_installed: false
+    fallback_spatial_diversity_crc_select: true
+
+teams:
+  red:
+    info:
+      center_freq_hz: 433200000
+      bw_hz: 540000
+    jam_l1:
+      center_freq_hz: 432200000
+      bw_hz: 940000
+    jam_l2:
+      center_freq_hz: 432500000
+      bw_hz: 860000
+    jam_l3:
+      center_freq_hz: 432800000
+      bw_hz: 250000
+  blue:
+    info:
+      center_freq_hz: 433920000
+      bw_hz: 540000
+    jam_l1:
+      center_freq_hz: 434920000
+      bw_hz: 940000
+    jam_l2:
+      center_freq_hz: 434620000
+      bw_hz: 860000
+    jam_l3:
+      center_freq_hz: 434320000
+      bw_hz: 250000
+
+dynamic_rf_plan:
+  l1_l2_strategy: concurrent_info_and_jam
+  l3_narrowband_on_key_done: true
+  l3_rx_rf_bandwidth_hz: 700000
+  l3_fir_stopband_db: 85.0
+  l3_fir_cutoff_hz: 280000
+
+channelizer:
+  primary: freq_xlating_fir_filter_ccf
+  multi_channel_reserved: pfb_channelizer_ccf

@@ -1,0 +1,27 @@
+services:
+  sdr:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.sdr-ubuntu22
+    network_mode: host
+    environment:
+      - RM27_ASSETS_ROOT=/assets
+    volumes:
+      - rm27_ipc:/run/rm27_sdr
+      - ${RM27_ASSETS_ROOT:-/mnt/win_e/SDR27}:/assets:ro
+
+  ros2-bridge:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.ros2-humble-bridge
+    network_mode: host
+    environment:
+      - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+      - ROS_LOCALHOST_ONLY=1
+    volumes:
+      - rm27_ipc:/run/rm27_sdr
+    depends_on:
+      - sdr
+
+volumes:
+  rm27_ipc:

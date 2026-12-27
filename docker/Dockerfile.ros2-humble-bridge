@@ -1,0 +1,24 @@
+# Ubuntu 22.04 + ROS 2 Humble ultra-thin ZeroMQ bridge container
+FROM osrf/ros:humble-desktop
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+ENV RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+ENV ROS_LOCALHOST_ONLY=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-humble-rmw-cyclonedds-cpp \
+    python3-zmq \
+    python3-yaml \
+    python3-pytest \
+    python3-colcon-common-extensions \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace/ros2_ws
+RUN mkdir -p /workspace/ros2_ws/src/zmq_sdr_bridge /run/rm27_sdr
+
+# Build bridge package automatically once ros2_bridge/zmq_sdr_bridge/package.xml lands in M2
+COPY ros2_bridge* /workspace/ros2_ws/src/
+RUN bash -c 'source /opt/ros/humble/setup.bash && if [ -f /workspace/ros2_ws/src/zmq_sdr_bridge/package.xml ]; then colcon build --symlink-install; fi'
+
+CMD ["bash", "-lc", "source /opt/ros/humble/setup.bash && echo 'ROS 2 Humble ZMQ bridge container ready (RMW='\"$RMW_IMPLEMENTATION\"', LOCALHOST_ONLY='\"$ROS_LOCALHOST_ONLY\"')'"]

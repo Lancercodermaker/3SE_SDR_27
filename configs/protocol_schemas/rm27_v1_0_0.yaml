@@ -1,0 +1,194 @@
+schema_version: rm27_v1_0_0
+description: "RoboMaster 2027 referee & radar wireless protocol schema (V1.0.0)"
+
+framing:
+  sof: 0xA5
+  byte_order: little
+  crc8:
+    init: 0xFF
+    poly_reflected: 0x8C
+  crc16:
+    init: 0xFFFF
+    poly_reflected: 0x8408
+
+lineup:
+  active_slots: [1, 3, 4, 7]
+  reserved_slots: [2, 5]
+
+commands:
+  0x020E:
+    name: radar_info
+    length: 8
+    fields:
+      - name: radar_info
+        type: u8
+        offset: 0
+        bitfields:
+          double_vuln_chances: [0, 2]
+          enemy_double_vuln_active: [2, 1]
+          own_encrypt_level: [3, 2]
+          key_mutable: [5, 1]
+      - name: radar_info_2
+        type: u8
+        offset: 1
+        bitfields:
+          fortify_active: [0, 1]
+          fortify_chances_remaining: [1, 3]
+      - {name: fortify_center_x_mm, type: u16, offset: 2}
+      - {name: fortify_center_y_mm, type: u16, offset: 4}
+      - {name: fortify_radius_mm, type: u16, offset: 6}
+
+  0x0301:
+    name: robot_interaction_data
+    interaction_header_bytes: 6
+    header_fields:
+      - {name: data_cmd_id, type: u16, offset: 0}
+      - {name: sender_id, type: u16, offset: 2}
+      - {name: receiver_id, type: u16, offset: 4}
+    sub_commands:
+      0x0121:
+        name: radar_cmd
+        length: 13
+        outer_data_length: 19
+        verify_cooldown_sec: 10.0
+        fields:
+          - {name: radar_cmd, type: u8, offset: 0}
+          - {name: password_cmd, type: u8, offset: 1}
+          - {name: password, type: ascii, offset: 2, length: 6}
+          - {name: armor_fortify_cmd, type: u8, offset: 8}
+          - {name: fortify_center_x_mm, type: u16, offset: 9}
+          - {name: fortify_center_y_mm, type: u16, offset: 11}
+
+  0x0A01:
+    name: enemy_positions
+    length: 24
+    fields:
+      - {name: heavy_x_cm, type: u16, offset: 0}
+      - {name: heavy_y_cm, type: u16, offset: 2}
+      - {name: reserved_2_x_cm, type: u16, offset: 4}
+      - {name: reserved_2_y_cm, type: u16, offset: 6}
+      - {name: infantry_3_x_cm, type: u16, offset: 8}
+      - {name: infantry_3_y_cm, type: u16, offset: 10}
+      - {name: infantry_4_x_cm, type: u16, offset: 12}
+      - {name: infantry_4_y_cm, type: u16, offset: 14}
+      - {name: reserved_5_x_cm, type: u16, offset: 16}
+      - {name: reserved_5_y_cm, type: u16, offset: 18}
+      - {name: sentry_x_cm, type: u16, offset: 20}
+      - {name: sentry_y_cm, type: u16, offset: 22}
+
+  0x0A02:
+    name: enemy_hp
+    length: 12
+    fields:
+      - {name: heavy_hp, type: u16, offset: 0}
+      - {name: reserved_2_hp, type: u16, offset: 2}
+      - {name: infantry_3_hp, type: u16, offset: 4}
+      - {name: infantry_4_hp, type: u16, offset: 6}
+      - {name: reserved_5_hp, type: u16, offset: 8}
+      - {name: sentry_hp, type: u16, offset: 10}
+
+  0x0A03:
+    name: enemy_ammo
+    length: 10
+    fields:
+      - {name: heavy_ammo, type: u16, offset: 0}
+      - {name: infantry_3_ammo, type: u16, offset: 2}
+      - {name: infantry_4_ammo, type: u16, offset: 4}
+      - {name: reserved_6_ammo, type: u16, offset: 6}
+      - {name: sentry_ammo, type: u16, offset: 8}
+
+  0x0A04:
+    name: enemy_macro_status
+    length: 12
+    fields:
+      - {name: remaining_gold, type: u16, offset: 0}
+      - {name: total_gold, type: u16, offset: 2}
+      - name: buff_zone_status
+        type: u32
+        offset: 4
+        bitfields:
+          enemy_supply_zone: [0, 1]
+          r_fortress: [1, 3]
+          b_fortress: [4, 3]
+          r_base: [7, 3]
+          b_base: [10, 3]
+          enemy_high_ground: [13, 1]
+          r_central_highland: [14, 2]
+          b_central_highland: [16, 2]
+          r_outpost: [18, 3]
+          b_outpost: [21, 3]
+      - name: terrain_and_territory_status
+        type: u32
+        offset: 8
+        bitfields:
+          enemy_central_highland_top: [0, 1]
+          own_central_highland_top: [1, 1]
+          enemy_road_top: [2, 1]
+          own_road_top: [3, 1]
+          enemy_tunnel_road_low: [4, 1]
+          enemy_tunnel_road_mid: [5, 1]
+          enemy_tunnel_road_high: [6, 1]
+          enemy_tunnel_center_near_low: [7, 1]
+          enemy_tunnel_center_near_mid: [8, 1]
+          enemy_tunnel_center_near_high: [9, 1]
+          enemy_tunnel_center_far_low: [10, 1]
+          enemy_tunnel_center_far_mid: [11, 1]
+          enemy_tunnel_center_far_high: [12, 1]
+          own_tunnel_road_low: [13, 1]
+          own_tunnel_road_mid: [14, 1]
+          own_tunnel_road_high: [15, 1]
+          own_tunnel_center_near_low: [16, 1]
+          own_tunnel_center_near_mid: [17, 1]
+          own_tunnel_center_near_high: [18, 1]
+          own_tunnel_center_far_low: [19, 1]
+          own_tunnel_center_far_mid: [20, 1]
+          own_tunnel_center_far_high: [21, 1]
+          r_outpost_control: [22, 2]
+          b_outpost_control: [24, 2]
+          r_base_control: [26, 2]
+          b_base_control: [28, 2]
+
+  0x0A05:
+    name: enemy_buffs
+    length: 47
+    fields:
+      - {name: heavy_recovery_pct, type: u8, offset: 0}
+      - {name: heavy_cooling_val, type: u16, offset: 1}
+      - {name: heavy_defense_pct, type: u8, offset: 3}
+      - {name: heavy_vuln_pct, type: u8, offset: 4}
+      - {name: heavy_attack_pct, type: u16, offset: 5}
+      - {name: reserved_2_recovery_pct, type: u8, offset: 7}
+      - {name: reserved_2_cooling_val, type: u16, offset: 8}
+      - {name: reserved_2_defense_pct, type: u8, offset: 10}
+      - {name: reserved_2_vuln_pct, type: u8, offset: 11}
+      - {name: reserved_2_attack_pct, type: u16, offset: 12}
+      - {name: infantry_3_recovery_pct, type: u8, offset: 14}
+      - {name: infantry_3_cooling_val, type: u16, offset: 15}
+      - {name: infantry_3_defense_pct, type: u8, offset: 17}
+      - {name: infantry_3_vuln_pct, type: u8, offset: 18}
+      - {name: infantry_3_attack_pct, type: u16, offset: 19}
+      - {name: infantry_4_recovery_pct, type: u8, offset: 21}
+      - {name: infantry_4_cooling_val, type: u16, offset: 22}
+      - {name: infantry_4_defense_pct, type: u8, offset: 24}
+      - {name: infantry_4_vuln_pct, type: u8, offset: 25}
+      - {name: infantry_4_attack_pct, type: u16, offset: 26}
+      - {name: sentry_recovery_pct, type: u8, offset: 28}
+      - {name: sentry_cooling_val, type: u16, offset: 29}
+      - {name: sentry_defense_pct, type: u8, offset: 31}
+      - {name: sentry_vuln_pct, type: u8, offset: 32}
+      - {name: sentry_attack_pct, type: u16, offset: 33}
+      - {name: sentry_posture, type: u8, offset: 35}
+      - {name: heavy_state, type: u8, offset: 36}
+      - {name: reserved_2_state, type: u8, offset: 37}
+      - {name: infantry_3_state, type: u8, offset: 38}
+      - {name: infantry_4_state, type: u8, offset: 39}
+      - {name: sentry_state, type: u8, offset: 40}
+      - {name: enemy_fortify_center_x_mm, type: u16, offset: 41}
+      - {name: enemy_fortify_center_y_mm, type: u16, offset: 43}
+      - {name: enemy_fortify_radius_mm, type: u16, offset: 45}
+
+  0x0A06:
+    name: enemy_jam_key
+    length: 6
+    fields:
+      - {name: key, type: ascii, offset: 0, length: 6}

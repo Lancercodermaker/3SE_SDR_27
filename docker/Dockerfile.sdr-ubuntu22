@@ -1,0 +1,35 @@
+# Ubuntu 22.04 target SDR runtime (GNU Radio 3.10 + libiio + pyzmq, ZERO ROS 2)
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+ENV RM27_ASSETS_ROOT=/assets
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3 \
+    python3-pip \
+    python3-numpy \
+    python3-scipy \
+    python3-yaml \
+    python3-matplotlib \
+    python3-pytest \
+    python3-zmq \
+    python3-iio \
+    libiio-utils \
+    libiio-dev \
+    gnuradio \
+    git \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace/RM27-SDR
+COPY pyproject.toml ./
+COPY configs ./configs
+COPY src ./src
+COPY rf_sim ./rf_sim
+COPY tests ./tests
+
+RUN pip3 install --no-cache-dir --no-build-isolation --no-deps -e . \
+    && mkdir -p /run/rm27_sdr
+
+CMD ["python3", "-m", "pytest", "-v"]

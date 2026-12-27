@@ -1,0 +1,27 @@
+profile_id: rm26_gfsk_v1_5
+phy_plugin: gfsk_rm26
+
+modulation:
+  nominal_sample_rate_hz: 1000000
+  nominal_sps: 52
+  nominal_symbol_rate_hz: 19230.76923076923
+  bt: 0.35
+  rx_sps_search_min_at_1msps: 47.0
+  rx_sps_search_max_at_1msps: 52.0
+
+framing:
+  preamble_hex: ""
+  bit_order: msb_first
+  access_codes:
+    info: "2F6F4C74B914492E"
+    jam: "16E8D377151C712D"
+  header_hex: "000F000F"
+  payload_bytes: 15
+  packet_bytes: 27
+  pad_byte_hex: "CC"
+  max_access_code_hamming: 2
+
+channel_coding:
+  whitening: none
+  interleaving: none
+  fec: none

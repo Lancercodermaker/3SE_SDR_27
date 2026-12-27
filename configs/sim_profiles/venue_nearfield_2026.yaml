@@ -1,0 +1,35 @@
+profile_id: venue_nearfield_2026
+reference_photos_rel_path: "Docs/venue_photos"
+carrier_freq_hz: 433920000
+wavelength_mm: 691.37
+
+tx_box_mm:
+  width_x: 426.0
+  depth_z: 509.0
+  height_y: 190.0
+  material: pec_black_metal
+  window_material: acrylic
+
+tx_antennas:
+  groups: 2
+  elements_per_group: 4
+  polarization: vertical
+  type: sma_stub
+  ab_spacing_mm: 93.0
+  group_a_mm: [669.0, 65.0, 420.0]
+  group_b_mm: [762.0, 65.0, 420.0]
+
+rx_antenna:
+  type: yagi_6elem
+  position_mm: [633.0, 211.0, 516.0]
+  dist_a_to_rx_mm: 178.0
+  dist_b_to_rx_mm: 217.0
+  near_field_regime: reactive_near_field
+
+fitting_metrics:
+  - inband_psd_rmse_db
+  - sir_deviation_db
+  - snr_db
+  - cfo_timing_drift
+  - demod_per
+  - key_intel_decode_rate

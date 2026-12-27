@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3-matplotlib \
     python3-pytest \
     python3-zmq \
-    python3-iio \
+    python3-libiio \
     libiio-utils \
     libiio-dev \
     gnuradio \
@@ -26,6 +26,8 @@ WORKDIR /workspace/RM27-SDR
 COPY pyproject.toml ./
 COPY configs ./configs
 COPY src ./src
+COPY gnuradio ./gnuradio
+COPY tx_nanosdr ./tx_nanosdr
 COPY rf_sim ./rf_sim
 COPY tests ./tests
 

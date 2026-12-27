@@ -33,19 +33,30 @@ def test_pfb_channelizer_reserved_placeholder() -> None:
 
 
 @pytest.mark.parametrize(
-    ("rel", "fs", "fc", "stream", "offset_hz", "expected_key", "expected_cmds"),
+    ("rel", "fs", "fc", "scale", "start_sample", "max_samples", "stream", "offset_hz", "expected_key", "expected_cmds"),
     [
-        ("official_and_samples/RX_BLUE_ganrao_1", 2_000_000, 434_920_000, "jam", 0.0, "fcYqTC", set()),
-        ("official_and_samples/RX_BLUE_ganrao_3", 2_000_000, 434_320_000, "jam", 0.0, "fcYqTC", set()),
-        ("official_and_samples/disturb_rx_red_level1_20260522_0848_6s.fc32", 1_000_000, 432_200_000, "jam", 0.0, "JzMyK0", set()),
-        ("official_and_samples/RX_BLUE (2)", 2_000_000, 433_920_000, "jam", 1_000_000.0, "fcYqTC", set()),
-        ("official_and_samples/blue_info_1M/blue_info_1M.fc32", 1_000_000, 433_920_000, "info", 0.0, None, {"0x0A01", "0x0A02", "0x0A03", "0x0A04", "0x0A05"}),
+        ("official_and_samples/RX_BLUE_ganrao_1", 2_000_000, 434_920_000, 1.0, 0, 1_500_000, "jam", 0.0, "fcYqTC", set()),
+        ("official_and_samples/RX_BLUE_ganrao_2", 2_000_000, 434_620_000, 1.0, 0, 1_500_000, "jam", 0.0, "fcYqTC", set()),
+        ("official_and_samples/RX_BLUE_ganrao_3", 2_000_000, 434_320_000, 1.0, 0, 1_500_000, "jam", 0.0, "fcYqTC", set()),
+        ("official_and_samples/disturb_rx_red_level1_20260522_0848_6s.fc32", 1_000_000, 432_200_000, 1.0, 0, 1_500_000, "jam", 0.0, "JzMyK0", set()),
+        ("official_and_samples/RX_BLUE (2)", 2_000_000, 433_920_000, 1.0, 0, 2_000_000, "jam", 1_000_000.0, "fcYqTC", set()),
+        ("official_and_samples/blue_info_1M/blue_info_1M.fc32", 1_000_000, 433_920_000, 1.0, 0, 2_000_000, "info", 0.0, None, {"0x0A01", "0x0A02", "0x0A03", "0x0A04", "0x0A05"}),
+        ("RADAR_RADIO/radio_logs/match_20260805_103042_249600.c64", 1_000_000, 432_200_000, 2048.0, 800_200_000, 1_000_000, "jam", 0.0, "fgN1FR", set()),
+        ("RADAR_RADIO/radio_logs/match_20260806_090023_018798.c64", 1_000_000, 432_200_000, 2048.0, 203_600_000, 1_000_000, "info", 0.0, None, {"0x0A03", "0x0A04"}),
+        ("RADAR_RADIO/radio_logs/match_20260806_195406_807264.c64", 1_000_000, 432_200_000, 2048.0, 460_200_000, 1_000_000, "info", 0.0, None, {"0x0A02", "0x0A03", "0x0A04"}),
+        ("RADAR_RADIO/radio_logs/match_20260807_111711_869013.c64", 1_000_000, 432_200_000, 2048.0, 76_300_000, 1_000_000, "jam", 0.0, "JnpRs8", set()),
+        ("RADAR_RADIO/radio_logs/match_20260807_112859_864927.c64", 1_000_000, 432_200_000, 2048.0, 60_800_000, 1_000_000, "jam", 0.0, "gS0Y6v", set()),
+        ("raw_data_1_本场己方为红方/raw_data.bin", 1_000_000, 432_200_000, 1.0, 268_200_000, 1_000_000, "jam", 0.0, "PAxlH8", set()),
+        ("raw_data_1_本场己方为红方/raw_data.bin", 1_000_000, 432_200_000, 1.0, 914_700_000, 1_000_000, "jam", 0.0, "WAeWf2", set()),
     ],
 )
 def test_gnuradio_offline_real_rm26_captures(
     rel: str,
     fs: int,
     fc: int,
+    scale: float,
+    start_sample: int,
+    max_samples: int,
     stream: str,
     offset_hz: float,
     expected_key: str | None,
@@ -74,7 +85,9 @@ def test_gnuradio_offline_real_rm26_captures(
         file_path=fp,
         sample_rate_hz=fs,
         center_freq_hz=fc,
-        max_samples=2_000_000,
+        full_scale=scale,
+        start_sample=start_sample,
+        max_samples=max_samples,
         explicit_info_offset_hz=offset_hz if stream == "info" else None,
         explicit_jam_offset_hz=offset_hz if stream == "jam" else None,
     )

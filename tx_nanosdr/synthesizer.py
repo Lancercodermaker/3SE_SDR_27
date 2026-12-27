@@ -91,6 +91,7 @@ def synthesize_jam_key(
     repeat_frames: int = 6,
     amplitude: float = 0.5,
     cfo_hz: float = 0.0,
+    bt: float | None = None,
     stream_name: str = "jam",
 ) -> TxWaveformArtifact:
     """Synthesize a nominal-rate 0x0A06 jammer key waveform using shared L1/L2/L3."""
@@ -112,11 +113,12 @@ def synthesize_jam_key(
 
     bits = codec.encode_stream(bytes(stream), stream_name=stream_name, pad=True)
     nominal_sps = float(sample_rate_hz) / NOMINAL_SYMBOL_RATE_HZ
+    use_bt = float(bt) if bt is not None else float(air.bt)
     iq = phy.modulate(
         bits,
         sample_rate_hz=sample_rate_hz,
         bandwidth_hz=float(bandwidth_hz),
-        bt=air.bt,
+        bt=use_bt,
         sps=nominal_sps,
         cfo_hz=cfo_hz,
     )
@@ -128,7 +130,7 @@ def synthesize_jam_key(
         amplitude=amplitude,
         air_profile_id=air.profile_id,
         schema_version=schema.version,
-        extra_provenance={"mode": "jam_key", "key": key, "repeat_frames": int(repeat_frames), "cfo_hz": float(cfo_hz)},
+        extra_provenance={"mode": "jam_key", "key": key, "repeat_frames": int(repeat_frames), "cfo_hz": float(cfo_hz), "bt": use_bt},
     )
 
 
@@ -143,6 +145,7 @@ def synthesize_info_burst(
     repeat_bursts: int = 3,
     amplitude: float = 0.5,
     cfo_hz: float = 0.0,
+    bt: float | None = None,
     stream_name: str = "info",
 ) -> TxWaveformArtifact:
     """Synthesize a nominal-rate info waveform (0x0A01..0x0A05) using shared L1/L2/L3."""
@@ -167,11 +170,12 @@ def synthesize_info_burst(
 
     bits = codec.encode_stream(bytes(stream), stream_name=stream_name, pad=True)
     nominal_sps = float(sample_rate_hz) / NOMINAL_SYMBOL_RATE_HZ
+    use_bt = float(bt) if bt is not None else float(air.bt)
     iq = phy.modulate(
         bits,
         sample_rate_hz=sample_rate_hz,
         bandwidth_hz=float(bandwidth_hz),
-        bt=air.bt,
+        bt=use_bt,
         sps=nominal_sps,
         cfo_hz=cfo_hz,
     )
@@ -188,6 +192,7 @@ def synthesize_info_burst(
             "cmd_ids": [f"0x{c:04X}" for c, _ in frame_specs],
             "repeat_bursts": int(repeat_bursts),
             "cfo_hz": float(cfo_hz),
+            "bt": use_bt,
         },
     )
 

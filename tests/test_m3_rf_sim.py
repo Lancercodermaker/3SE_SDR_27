@@ -152,7 +152,7 @@ def test_m3_fitting_report_six_metrics_present() -> None:
     if not jp.is_file():
         pytest.skip("Gate M3 fitting report not generated yet")
     data = json.loads(jp.read_text(encoding="utf-8"))
-    assert len(data["benchmarks"]) >= 4
+    assert len(data["benchmarks"]) >= 6
     required_keys = {
         "inband_psd_rmse_db",
         "sir_deviation_db",
@@ -167,8 +167,16 @@ def test_m3_fitting_report_six_metrics_present() -> None:
         "decode_rate_real_pct",
         "decode_rate_sim_pct",
     }
+    by_label = {bm["label"]: bm for bm in data["benchmarks"]}
     for bm in data["benchmarks"]:
         assert required_keys.issubset(bm.keys())
+        assert abs(bm["sps_diff"]) <= 0.25
+        # Every benchmark's fitted synthetic waveform must decode the exact real keys/commands
+        assert bm["decoded_keys_sim"] == bm["decoded_keys_real"]
+        assert set(bm["decoded_cmds_sim"].keys()) == set(bm["decoded_cmds_real"].keys())
+    assert "fcYqTC" in by_label["RX_BLUE (2) [jam+1M]"]["decoded_keys_sim"]
+    assert by_label["blue_info_1M"]["sir_deviation_db"] <= 5.0
     assert mp.is_file()
+    assert (repo_root() / "rf_sim" / "em_openems" / "reports" / "venue_nearfield_3d_scene.png").is_file()
     assert (repo_root() / "rf_sim" / "fitting" / "reports" / "m3_psd_overlay.png").is_file()
     assert (repo_root() / "rf_sim" / "fitting" / "reports" / "m3_six_metric_comparison.png").is_file()

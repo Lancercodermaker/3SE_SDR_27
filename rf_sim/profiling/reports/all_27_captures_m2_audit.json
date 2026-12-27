@@ -1,0 +1,2222 @@
+{
+  "total_files": 27,
+  "captures": [
+    {
+      "idx": 1,
+      "directory": "official_and_samples",
+      "name": "RX_BLUE_ganrao_1",
+      "relative_path": "official_and_samples/RX_BLUE_ganrao_1",
+      "size_mb": 114.25,
+      "duration_sec": 7.487488,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 434920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 66,
+      "total_crc_ok": 66,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [
+        "fcYqTC"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 66
+      },
+      "snr_median_db": 14.396458967699843,
+      "snr_max_db": 14.396458967699843,
+      "cfo_min_khz": -41.40215926416469,
+      "cfo_max_khz": -41.40215926416469,
+      "sps_median": 104.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Blue L1 Oracle",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 14.396458967699843,
+          "cfo_hz": -41402.159264164686,
+          "sps": 104.0,
+          "ac_hits": 66,
+          "crc_ok": 66,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "fcYqTC"
+          ],
+          "cmds": {
+            "0x0A06": 66
+          }
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "directory": "official_and_samples",
+      "name": "RX_BLUE_ganrao_2",
+      "relative_path": "official_and_samples/RX_BLUE_ganrao_2",
+      "size_mb": 115.25,
+      "duration_sec": 7.553024,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 434620000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 65,
+      "total_crc_ok": 61,
+      "total_crc8_fail": 3,
+      "total_crc16_fail": 1,
+      "decoded_keys": [
+        "fcYqTC"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 61
+      },
+      "snr_median_db": 13.353222502313448,
+      "snr_max_db": 13.353222502313448,
+      "cfo_min_khz": -32.024002175224595,
+      "cfo_max_khz": -32.024002175224595,
+      "sps_median": 104.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Blue L2 Oracle",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 13.353222502313448,
+          "cfo_hz": -32024.002175224596,
+          "sps": 104.0,
+          "ac_hits": 65,
+          "crc_ok": 61,
+          "crc8_fail": 3,
+          "crc16_fail": 1,
+          "keys": [
+            "fcYqTC"
+          ],
+          "cmds": {
+            "0x0A06": 61
+          }
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "directory": "official_and_samples",
+      "name": "RX_BLUE_ganrao_3",
+      "relative_path": "official_and_samples/RX_BLUE_ganrao_3",
+      "size_mb": 139.6328125,
+      "duration_sec": 9.150976,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 434320000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 66,
+      "total_crc_ok": 66,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [
+        "fcYqTC"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 66
+      },
+      "snr_median_db": 14.968489468952617,
+      "snr_max_db": 14.968489468952617,
+      "cfo_min_khz": -6.614721840589555,
+      "cfo_max_khz": -6.614721840589555,
+      "sps_median": 104.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Blue L3 Oracle",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 14.968489468952617,
+          "cfo_hz": -6614.721840589555,
+          "sps": 104.0,
+          "ac_hits": 66,
+          "crc_ok": 66,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "fcYqTC"
+          ],
+          "cmds": {
+            "0x0A06": 66
+          }
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "directory": "official_and_samples",
+      "name": "RX_BLUE (2)",
+      "relative_path": "official_and_samples/RX_BLUE (2)",
+      "size_mb": 117.75,
+      "duration_sec": 7.716864,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 64,
+      "total_crc_ok": 4,
+      "total_crc8_fail": 21,
+      "total_crc16_fail": 28,
+      "decoded_keys": [
+        "fcYqTC"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 4
+      },
+      "snr_median_db": 7.214086863175227,
+      "snr_max_db": 7.214086863175227,
+      "cfo_min_khz": -106.85267845333382,
+      "cfo_max_khz": -106.85267845333382,
+      "sps_median": 104.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Composite info+L1(+1MHz)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 7.214086863175227,
+          "cfo_hz": -106852.67845333382,
+          "sps": 104.0,
+          "ac_hits": 64,
+          "crc_ok": 4,
+          "crc8_fail": 21,
+          "crc16_fail": 28,
+          "keys": [
+            "fcYqTC"
+          ],
+          "cmds": {
+            "0x0A06": 4
+          }
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "directory": "official_and_samples/blue_info_1M",
+      "name": "blue_info_1M.fc32",
+      "relative_path": "official_and_samples/blue_info_1M/blue_info_1M.fc32",
+      "size_mb": 76.2939453125,
+      "duration_sec": 10.0,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "info"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 181,
+      "total_crc_ok": 87,
+      "total_crc8_fail": 3,
+      "total_crc16_fail": 7,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {
+        "0x0A01": 18,
+        "0x0A02": 20,
+        "0x0A03": 18,
+        "0x0A04": 17,
+        "0x0A05": 14
+      },
+      "snr_median_db": 11.567988040549935,
+      "snr_max_db": 11.567988040549935,
+      "cfo_min_khz": -23.581951445474928,
+      "cfo_max_khz": -23.581951445474928,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Blue 1M info (0x0A01..0x0A05)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 11.567988040549935,
+          "cfo_hz": -23581.95144547493,
+          "sps": 47.0,
+          "ac_hits": 181,
+          "crc_ok": 87,
+          "crc8_fail": 3,
+          "crc16_fail": 7,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 18,
+            "0x0A02": 20,
+            "0x0A03": 18,
+            "0x0A04": 17,
+            "0x0A05": 14
+          }
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "directory": "official_and_samples",
+      "name": "disturb_rx_red_level1_20260522_0848_6s.fc32",
+      "relative_path": "official_and_samples/disturb_rx_red_level1_20260522_0848_6s.fc32",
+      "size_mb": 45.7763671875,
+      "duration_sec": 6.0,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 1,
+      "total_ac_hits": 177,
+      "total_crc_ok": 176,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [
+        "JzMyK0"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 176
+      },
+      "snr_median_db": 14.958645173743408,
+      "snr_max_db": 14.958645173743408,
+      "cfo_min_khz": -6.655357197282894,
+      "cfo_max_khz": -6.655357197282894,
+      "sps_median": 52.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Red L1 disturbance",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 0.0,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 14.958645173743408,
+          "cfo_hz": -6655.357197282894,
+          "sps": 52.0,
+          "ac_hits": 177,
+          "crc_ok": 176,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "JzMyK0"
+          ],
+          "cmds": {
+            "0x0A06": 176
+          }
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "directory": "official_and_samples",
+      "name": "RX_BLUE",
+      "relative_path": "official_and_samples/RX_BLUE",
+      "size_mb": 150.75,
+      "duration_sec": 9.879552,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "info",
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 9,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 3.9662170389611595,
+      "snr_max_db": 4.41111629004972,
+      "cfo_min_khz": -74.15956059061864,
+      "cfo_max_khz": 5.574282444552344,
+      "sps_median": 103.75,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "context_negative",
+      "note": "manifest context_negative (no JamCode expected)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 8,
+      "directory": "official_and_samples",
+      "name": "RX_RED_ganrao_1",
+      "relative_path": "official_and_samples/RX_RED_ganrao_1",
+      "size_mb": 129.75,
+      "duration_sec": 8.503296,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.600143055620131,
+      "snr_max_db": 2.600143055620131,
+      "cfo_min_khz": -21.860518473252828,
+      "cfo_max_khz": -21.860518473252828,
+      "sps_median": 97.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (red L1, low SNR)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 9,
+      "directory": "official_and_samples",
+      "name": "RX_RED_ganrao_2",
+      "relative_path": "official_and_samples/RX_RED_ganrao_2",
+      "size_mb": 121.6328125,
+      "duration_sec": 7.971328,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 432500000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.4250447233008003,
+      "snr_max_db": 2.4250447233008003,
+      "cfo_min_khz": -18.297477247637346,
+      "cfo_max_khz": -18.297477247637346,
+      "sps_median": 97.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (red L2, low SNR)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 10,
+      "directory": "official_and_samples",
+      "name": "RX_RED_ganrao_3",
+      "relative_path": "official_and_samples/RX_RED_ganrao_3",
+      "size_mb": 130.0,
+      "duration_sec": 8.51968,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 432800000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.5835803135892874,
+      "snr_max_db": 2.5835803135892874,
+      "cfo_min_khz": 7.177479624735861,
+      "cfo_max_khz": 7.177479624735861,
+      "sps_median": 100.8,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (red L3, low SNR)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 11,
+      "directory": "official_and_samples",
+      "name": "RX_RED",
+      "relative_path": "official_and_samples/RX_RED",
+      "size_mb": 138.75,
+      "duration_sec": 9.09312,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "info",
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.9055784904213704,
+      "snr_max_db": 3.5207170702425183,
+      "cfo_min_khz": 18.703881092351484,
+      "cfo_max_khz": 59.82363480163377,
+      "sps_median": 99.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (red team sample)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 12,
+      "directory": "official_and_samples",
+      "name": "RX_RED (2)",
+      "relative_path": "official_and_samples/RX_RED (2)",
+      "size_mb": 281.25,
+      "duration_sec": 18.432,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "info",
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.343498104678436,
+      "snr_max_db": 2.5714488145599295,
+      "cfo_min_khz": 26.964271083157684,
+      "cfo_max_khz": 61.089278341210985,
+      "sps_median": 101.9,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (legacy CRC16=0)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 13,
+      "directory": "official_and_samples",
+      "name": "blue_1",
+      "relative_path": "official_and_samples/blue_1",
+      "size_mb": 144.75,
+      "duration_sec": 9.486336,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 433920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 8.901545236324909,
+      "snr_max_db": 14.788632194711651,
+      "cfo_min_khz": -1.355326769291627,
+      "cfo_max_khz": 0.30152059818495763,
+      "sps_median": 104.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (legacy self-sim, 0 RM26 AC hits)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 14,
+      "directory": "official_and_samples",
+      "name": "njupt_blue_干扰波1_自己模拟的",
+      "relative_path": "official_and_samples/njupt_blue_干扰波1_自己模拟的",
+      "size_mb": 82.5,
+      "duration_sec": 5.40672,
+      "sample_rate_hz": 2000000,
+      "center_freq_hz": 434920000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 0.2692961357092859,
+      "snr_max_db": 2.289432769703158,
+      "cfo_min_khz": 0.11630673791671871,
+      "cfo_max_khz": 0.23137645268370396,
+      "sps_median": 99.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "known_fault",
+      "note": "manifest fault (legacy self-sim, 0 RM26 AC hits)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 15,
+      "directory": "RADAR_RADIO/radio_logs",
+      "name": "match_20260805_103042_249600.c64",
+      "relative_path": "RADAR_RADIO/radio_logs/match_20260805_103042_249600.c64",
+      "size_mb": 9449.0,
+      "duration_sec": 1238.499328,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 9,
+      "total_ac_hits": 164,
+      "total_crc_ok": 84,
+      "total_crc8_fail": 6,
+      "total_crc16_fail": 17,
+      "decoded_keys": [
+        "fgN1FR"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A02": 5,
+        "0x0A05": 1,
+        "0x0A01": 4,
+        "0x0A03": 2,
+        "0x0A04": 5,
+        "0x0A06": 67
+      },
+      "snr_median_db": 9.354605186039606,
+      "snr_max_db": 13.3553640649252,
+      "cfo_min_khz": -43.935096972368584,
+      "cfo_max_khz": 300.8658054990448,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.7567,
+      "clip_alarm_windows": 1,
+      "status": "decoded",
+      "note": "Full match 9.3 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 179.849902,
+          "stream": "info",
+          "clip_pct": 0.032,
+          "snr_db": 11.414082647039269,
+          "cfo_hz": -42027.29090499409,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 1,
+          "crc8_fail": 1,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 257.39986,
+          "stream": "info",
+          "clip_pct": 0.0095,
+          "snr_db": 12.538661502233259,
+          "cfo_hz": -41473.274814347955,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 2,
+          "crc8_fail": 0,
+          "crc16_fail": 2,
+          "keys": [],
+          "cmds": {
+            "0x0A05": 1,
+            "0x0A01": 1
+          }
+        },
+        {
+          "start_sec": 334.949818,
+          "stream": "info",
+          "clip_pct": 0.033,
+          "snr_db": 11.5644338511084,
+          "cfo_hz": -41555.767372686154,
+          "sps": 47.0,
+          "ac_hits": 12,
+          "crc_ok": 4,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1,
+            "0x0A04": 2
+          }
+        },
+        {
+          "start_sec": 412.499776,
+          "stream": "info",
+          "clip_pct": 0.0383,
+          "snr_db": 10.797267939117944,
+          "cfo_hz": -42715.41491408122,
+          "sps": 47.0,
+          "ac_hits": 10,
+          "crc_ok": 3,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1,
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 490.049734,
+          "stream": "info",
+          "clip_pct": 0.0173,
+          "snr_db": 10.02312644524459,
+          "cfo_hz": -43935.096972368585,
+          "sps": 47.0,
+          "ac_hits": 10,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 800.249565,
+          "stream": "jam",
+          "clip_pct": 0.7567,
+          "snr_db": 9.201623937680269,
+          "cfo_hz": -5236.690858450631,
+          "sps": 47.05,
+          "ac_hits": 78,
+          "crc_ok": 67,
+          "crc8_fail": 3,
+          "crc16_fail": 8,
+          "keys": [
+            "fgN1FR"
+          ],
+          "cmds": {
+            "0x0A06": 67
+          }
+        },
+        {
+          "start_sec": 877.799523,
+          "stream": "info",
+          "clip_pct": 0.0174,
+          "snr_db": 11.605661353775476,
+          "cfo_hz": -43554.94192408903,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 2,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 1032.899439,
+          "stream": "info",
+          "clip_pct": 0.0289,
+          "snr_db": 10.650678010091891,
+          "cfo_hz": -42844.471812767326,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 3,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 2,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 1187.999355,
+          "stream": "info",
+          "clip_pct": 0.013300000000000001,
+          "snr_db": 11.72189049372545,
+          "cfo_hz": -42188.93824103233,
+          "sps": 47.0,
+          "ac_hits": 5,
+          "crc_ok": 1,
+          "crc8_fail": 1,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A04": 1
+          }
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "directory": "RADAR_RADIO/radio_logs",
+      "name": "match_20260806_090023_018798.c64",
+      "relative_path": "RADAR_RADIO/radio_logs/match_20260806_090023_018798.c64",
+      "size_mb": 5747.0,
+      "duration_sec": 753.270784,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 9,
+      "total_ac_hits": 89,
+      "total_crc_ok": 20,
+      "total_crc8_fail": 15,
+      "total_crc16_fail": 8,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {
+        "0x0A03": 7,
+        "0x0A04": 7,
+        "0x0A01": 4,
+        "0x0A02": 2
+      },
+      "snr_median_db": 10.100061692951675,
+      "snr_max_db": 12.321407660680476,
+      "cfo_min_khz": -49.06116153356247,
+      "cfo_max_khz": 22.791350408584126,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.1982,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Full match 5.7 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 203.614626,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 10.852019355048299,
+          "cfo_hz": -36580.67370808442,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 4,
+          "crc8_fail": 1,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 2,
+            "0x0A04": 2
+          }
+        },
+        {
+          "start_sec": 250.756928,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 10.420004904164667,
+          "cfo_hz": -38338.55095703415,
+          "sps": 47.0,
+          "ac_hits": 4,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1
+          }
+        },
+        {
+          "start_sec": 297.89923,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 11.726136103934355,
+          "cfo_hz": -37401.05863862454,
+          "sps": 47.0,
+          "ac_hits": 5,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1
+          }
+        },
+        {
+          "start_sec": 345.041533,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 12.211863496609165,
+          "cfo_hz": -38318.49201953414,
+          "sps": 47.0,
+          "ac_hits": 4,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1
+          }
+        },
+        {
+          "start_sec": 392.183835,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 12.321407660680476,
+          "cfo_hz": -31907.150919449035,
+          "sps": 47.0,
+          "ac_hits": 39,
+          "crc_ok": 3,
+          "crc8_fail": 14,
+          "crc16_fail": 2,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1,
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 439.326138,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 12.303602338414494,
+          "cfo_hz": -34234.52175229533,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 3,
+          "crc8_fail": 0,
+          "crc16_fail": 2,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 1,
+            "0x0A04": 1,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 533.610743,
+          "stream": "info",
+          "clip_pct": 0.1982,
+          "snr_db": 10.54819518871907,
+          "cfo_hz": -37150.18152154173,
+          "sps": 47.1,
+          "ac_hits": 3,
+          "crc_ok": 2,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 1,
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 580.753045,
+          "stream": "info",
+          "clip_pct": 0.1747,
+          "snr_db": 11.309995330002526,
+          "cfo_hz": -37745.95425826998,
+          "sps": 47.0,
+          "ac_hits": 6,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1
+          }
+        },
+        {
+          "start_sec": 722.179953,
+          "stream": "info",
+          "clip_pct": 0.0,
+          "snr_db": 10.570738722063389,
+          "cfo_hz": -33764.66070700418,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 4,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 2,
+            "0x0A04": 2
+          }
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "directory": "RADAR_RADIO/radio_logs",
+      "name": "match_20260806_195406_807264.c64",
+      "relative_path": "RADAR_RADIO/radio_logs/match_20260806_195406_807264.c64",
+      "size_mb": 8873.0,
+      "duration_sec": 1163.001856,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 11,
+      "total_ac_hits": 90,
+      "total_crc_ok": 33,
+      "total_crc8_fail": 5,
+      "total_crc16_fail": 10,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {
+        "0x0A04": 7,
+        "0x0A02": 11,
+        "0x0A03": 12,
+        "0x0A01": 3
+      },
+      "snr_median_db": 10.190795843992827,
+      "snr_max_db": 11.225242562179234,
+      "cfo_min_khz": 1.3404473919122246,
+      "cfo_max_khz": 44.25749138756696,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.1048,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Full match 8.7 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 168.877603,
+          "stream": "info",
+          "clip_pct": 0.0011,
+          "snr_db": 10.795794578144376,
+          "cfo_hz": 41763.35105112355,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 3,
+          "crc8_fail": 1,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A04": 1,
+            "0x0A02": 1,
+            "0x0A03": 1
+          }
+        },
+        {
+          "start_sec": 241.696386,
+          "stream": "info",
+          "clip_pct": 0.0015,
+          "snr_db": 10.609264884142,
+          "cfo_hz": 43399.4014412149,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 3,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 2,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 314.515169,
+          "stream": "info",
+          "clip_pct": 0.0007999999999999999,
+          "snr_db": 11.009430203033144,
+          "cfo_hz": 44096.93451020247,
+          "sps": 47.0,
+          "ac_hits": 4,
+          "crc_ok": 2,
+          "crc8_fail": 1,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1
+          }
+        },
+        {
+          "start_sec": 387.333952,
+          "stream": "info",
+          "clip_pct": 0.0023,
+          "snr_db": 10.311533570473818,
+          "cfo_hz": 43497.58541053382,
+          "sps": 47.0,
+          "ac_hits": 7,
+          "crc_ok": 3,
+          "crc8_fail": 1,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A01": 1,
+            "0x0A02": 1,
+            "0x0A03": 1
+          }
+        },
+        {
+          "start_sec": 460.152735,
+          "stream": "info",
+          "clip_pct": 0.0009,
+          "snr_db": 11.225242562179234,
+          "cfo_hz": 43475.48879993145,
+          "sps": 47.0,
+          "ac_hits": 13,
+          "crc_ok": 5,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 2,
+            "0x0A03": 2,
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 532.971518,
+          "stream": "info",
+          "clip_pct": 0.00019999999999999998,
+          "snr_db": 10.67341011794326,
+          "cfo_hz": 44257.49138756696,
+          "sps": 47.0,
+          "ac_hits": 3,
+          "crc_ok": 2,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1
+          }
+        },
+        {
+          "start_sec": 824.24665,
+          "stream": "info",
+          "clip_pct": 0.0012000000000000001,
+          "snr_db": 10.939107311158853,
+          "cfo_hz": 42911.49351831674,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 4,
+          "crc8_fail": 1,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 2,
+            "0x0A04": 1,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 897.065433,
+          "stream": "info",
+          "clip_pct": 0.0025,
+          "snr_db": 10.834280739856634,
+          "cfo_hz": 40372.73070225198,
+          "sps": 47.0,
+          "ac_hits": 8,
+          "crc_ok": 3,
+          "crc8_fail": 1,
+          "crc16_fail": 2,
+          "keys": [],
+          "cmds": {
+            "0x0A04": 1,
+            "0x0A02": 1,
+            "0x0A03": 1
+          }
+        },
+        {
+          "start_sec": 969.884216,
+          "stream": "info",
+          "clip_pct": 0.00039999999999999996,
+          "snr_db": 11.081923763812934,
+          "cfo_hz": 42289.645585794555,
+          "sps": 47.0,
+          "ac_hits": 9,
+          "crc_ok": 3,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A02": 1,
+            "0x0A03": 1,
+            "0x0A04": 1
+          }
+        },
+        {
+          "start_sec": 1042.702999,
+          "stream": "info",
+          "clip_pct": 0.0301,
+          "snr_db": 11.113620056633522,
+          "cfo_hz": 40933.232626697485,
+          "sps": 47.0,
+          "ac_hits": 8,
+          "crc_ok": 4,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A03": 2,
+            "0x0A04": 1,
+            "0x0A02": 1
+          }
+        },
+        {
+          "start_sec": 1115.521782,
+          "stream": "info",
+          "clip_pct": 0.1048,
+          "snr_db": 10.016748588051305,
+          "cfo_hz": 44191.76836659724,
+          "sps": 47.0,
+          "ac_hits": 6,
+          "crc_ok": 1,
+          "crc8_fail": 0,
+          "crc16_fail": 1,
+          "keys": [],
+          "cmds": {
+            "0x0A04": 1
+          }
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "directory": "RADAR_RADIO/radio_logs",
+      "name": "match_20260807_111711_869013.c64",
+      "relative_path": "RADAR_RADIO/radio_logs/match_20260807_111711_869013.c64",
+      "size_mb": 4012.5,
+      "duration_sec": 525.9264,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 13,
+      "total_ac_hits": 1096,
+      "total_crc_ok": 1020,
+      "total_crc8_fail": 14,
+      "total_crc16_fail": 53,
+      "decoded_keys": [
+        "JnpRs8"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 1020
+      },
+      "snr_median_db": 3.1506184027560966,
+      "snr_max_db": 11.246029609371263,
+      "cfo_min_khz": -7.266636360701785,
+      "cfo_max_khz": 18.257329016240735,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.7695,
+      "clip_alarm_windows": 1,
+      "status": "decoded",
+      "note": "Full match 4.0 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 76.289303,
+          "stream": "jam",
+          "clip_pct": 0.3363,
+          "snr_db": 8.796567580775736,
+          "cfo_hz": -6854.28550822215,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 83,
+          "crc8_fail": 1,
+          "crc16_fail": 0,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 83
+          }
+        },
+        {
+          "start_sec": 109.184691,
+          "stream": "jam",
+          "clip_pct": 0.43670000000000003,
+          "snr_db": 7.758205849475241,
+          "cfo_hz": -7103.633896159474,
+          "sps": 47.0,
+          "ac_hits": 79,
+          "crc_ok": 72,
+          "crc8_fail": 0,
+          "crc16_fail": 6,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 72
+          }
+        },
+        {
+          "start_sec": 142.080079,
+          "stream": "jam",
+          "clip_pct": 0.17830000000000001,
+          "snr_db": 11.246029609371263,
+          "cfo_hz": -6873.048607054574,
+          "sps": 47.0,
+          "ac_hits": 90,
+          "crc_ok": 84,
+          "crc8_fail": 1,
+          "crc16_fail": 4,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 84
+          }
+        },
+        {
+          "start_sec": 174.975467,
+          "stream": "jam",
+          "clip_pct": 0.2393,
+          "snr_db": 8.896835474841732,
+          "cfo_hz": -6866.533365496289,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 78,
+          "crc8_fail": 0,
+          "crc16_fail": 6,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 78
+          }
+        },
+        {
+          "start_sec": 207.870854,
+          "stream": "jam",
+          "clip_pct": 0.3448,
+          "snr_db": 8.94007856548174,
+          "cfo_hz": -7128.448352869105,
+          "sps": 47.0,
+          "ac_hits": 82,
+          "crc_ok": 75,
+          "crc8_fail": 2,
+          "crc16_fail": 5,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 75
+          }
+        },
+        {
+          "start_sec": 240.766242,
+          "stream": "jam",
+          "clip_pct": 0.2379,
+          "snr_db": 9.048020122084164,
+          "cfo_hz": -6882.075840407633,
+          "sps": 47.0,
+          "ac_hits": 83,
+          "crc_ok": 79,
+          "crc8_fail": 0,
+          "crc16_fail": 3,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 79
+          }
+        },
+        {
+          "start_sec": 273.66163,
+          "stream": "jam",
+          "clip_pct": 0.327,
+          "snr_db": 8.765900133768014,
+          "cfo_hz": -7266.636360701785,
+          "sps": 47.0,
+          "ac_hits": 83,
+          "crc_ok": 79,
+          "crc8_fail": 0,
+          "crc16_fail": 3,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 79
+          }
+        },
+        {
+          "start_sec": 306.557018,
+          "stream": "jam",
+          "clip_pct": 0.7695,
+          "snr_db": 8.81636020359757,
+          "cfo_hz": -6735.541720864101,
+          "sps": 47.0,
+          "ac_hits": 86,
+          "crc_ok": 79,
+          "crc8_fail": 0,
+          "crc16_fail": 7,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 79
+          }
+        },
+        {
+          "start_sec": 339.452405,
+          "stream": "jam",
+          "clip_pct": 0.2487,
+          "snr_db": 8.78323048062663,
+          "cfo_hz": -6973.659190803679,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 77,
+          "crc8_fail": 0,
+          "crc16_fail": 5,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 77
+          }
+        },
+        {
+          "start_sec": 372.347793,
+          "stream": "jam",
+          "clip_pct": 0.35569999999999996,
+          "snr_db": 9.084834534633224,
+          "cfo_hz": -7266.547188787605,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 76,
+          "crc8_fail": 3,
+          "crc16_fail": 4,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 76
+          }
+        },
+        {
+          "start_sec": 405.243181,
+          "stream": "jam",
+          "clip_pct": 0.1776,
+          "snr_db": 10.761327096210124,
+          "cfo_hz": -6640.750078832905,
+          "sps": 47.0,
+          "ac_hits": 86,
+          "crc_ok": 80,
+          "crc8_fail": 3,
+          "crc16_fail": 3,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 80
+          }
+        },
+        {
+          "start_sec": 438.138569,
+          "stream": "jam",
+          "clip_pct": 0.3327,
+          "snr_db": 8.899845081225983,
+          "cfo_hz": -6945.129870095494,
+          "sps": 47.0,
+          "ac_hits": 83,
+          "crc_ok": 77,
+          "crc8_fail": 2,
+          "crc16_fail": 3,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 77
+          }
+        },
+        {
+          "start_sec": 471.033956,
+          "stream": "jam",
+          "clip_pct": 0.108,
+          "snr_db": 11.202810941617772,
+          "cfo_hz": -6798.445865845133,
+          "sps": 47.0,
+          "ac_hits": 88,
+          "crc_ok": 81,
+          "crc8_fail": 2,
+          "crc16_fail": 4,
+          "keys": [
+            "JnpRs8"
+          ],
+          "cmds": {
+            "0x0A06": 81
+          }
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "directory": "RADAR_RADIO/radio_logs",
+      "name": "match_20260807_112859_864927.c64",
+      "relative_path": "RADAR_RADIO/radio_logs/match_20260807_112859_864927.c64",
+      "size_mb": 3201.5,
+      "duration_sec": 419.627008,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam",
+        "info"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 14,
+      "total_ac_hits": 1126,
+      "total_crc_ok": 1007,
+      "total_crc8_fail": 27,
+      "total_crc16_fail": 77,
+      "decoded_keys": [
+        "gS0Y6v"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 1007
+      },
+      "snr_median_db": 3.2544071384432396,
+      "snr_max_db": 11.2054355870716,
+      "cfo_min_khz": -8.836860802667129,
+      "cfo_max_khz": 19.66071754999188,
+      "sps_median": 47.0,
+      "max_clip_pct": 0.5751000000000001,
+      "clip_alarm_windows": 1,
+      "status": "decoded",
+      "note": "Full match 3.2 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 60.840458,
+          "stream": "jam",
+          "clip_pct": 0.393,
+          "snr_db": 10.71170265593806,
+          "cfo_hz": -7510.290078418591,
+          "sps": 47.0,
+          "ac_hits": 86,
+          "crc_ok": 78,
+          "crc8_fail": 4,
+          "crc16_fail": 4,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 78
+          }
+        },
+        {
+          "start_sec": 87.074418,
+          "stream": "jam",
+          "clip_pct": 0.3333,
+          "snr_db": 8.885164005060435,
+          "cfo_hz": -7354.041912055516,
+          "sps": 47.05,
+          "ac_hits": 79,
+          "crc_ok": 74,
+          "crc8_fail": 1,
+          "crc16_fail": 3,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 74
+          }
+        },
+        {
+          "start_sec": 113.308377,
+          "stream": "jam",
+          "clip_pct": 0.4431,
+          "snr_db": 8.275436798376543,
+          "cfo_hz": -7129.138960885117,
+          "sps": 47.0,
+          "ac_hits": 78,
+          "crc_ok": 73,
+          "crc8_fail": 0,
+          "crc16_fail": 4,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 73
+          }
+        },
+        {
+          "start_sec": 139.542336,
+          "stream": "jam",
+          "clip_pct": 0.5751000000000001,
+          "snr_db": 9.670794213439606,
+          "cfo_hz": -7378.158171649993,
+          "sps": 47.0,
+          "ac_hits": 83,
+          "crc_ok": 75,
+          "crc8_fail": 0,
+          "crc16_fail": 8,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 75
+          }
+        },
+        {
+          "start_sec": 165.776295,
+          "stream": "jam",
+          "clip_pct": 0.2815,
+          "snr_db": 8.820910873530952,
+          "cfo_hz": -7435.77461184861,
+          "sps": 47.0,
+          "ac_hits": 77,
+          "crc_ok": 70,
+          "crc8_fail": 0,
+          "crc16_fail": 6,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 70
+          }
+        },
+        {
+          "start_sec": 192.010254,
+          "stream": "jam",
+          "clip_pct": 0.31670000000000004,
+          "snr_db": 7.6844067070268185,
+          "cfo_hz": -7600.813800855918,
+          "sps": 47.0,
+          "ac_hits": 76,
+          "crc_ok": 66,
+          "crc8_fail": 3,
+          "crc16_fail": 6,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 66
+          }
+        },
+        {
+          "start_sec": 218.244214,
+          "stream": "jam",
+          "clip_pct": 0.2539,
+          "snr_db": 9.507523282229888,
+          "cfo_hz": -7509.3983592769655,
+          "sps": 47.0,
+          "ac_hits": 80,
+          "crc_ok": 71,
+          "crc8_fail": 5,
+          "crc16_fail": 5,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 71
+          }
+        },
+        {
+          "start_sec": 244.478173,
+          "stream": "jam",
+          "clip_pct": 0.16770000000000002,
+          "snr_db": 9.586680305381057,
+          "cfo_hz": -7338.74228831465,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 76,
+          "crc8_fail": 1,
+          "crc16_fail": 5,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 76
+          }
+        },
+        {
+          "start_sec": 270.712132,
+          "stream": "jam",
+          "clip_pct": 0.0557,
+          "snr_db": 11.2054355870716,
+          "cfo_hz": -7395.005971602659,
+          "sps": 47.0,
+          "ac_hits": 84,
+          "crc_ok": 72,
+          "crc8_fail": 4,
+          "crc16_fail": 9,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 72
+          }
+        },
+        {
+          "start_sec": 296.946091,
+          "stream": "jam",
+          "clip_pct": 0.2964,
+          "snr_db": 7.336595230166436,
+          "cfo_hz": -7292.308385607204,
+          "sps": 47.0,
+          "ac_hits": 75,
+          "crc_ok": 66,
+          "crc8_fail": 2,
+          "crc16_fail": 7,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 66
+          }
+        },
+        {
+          "start_sec": 323.18005,
+          "stream": "jam",
+          "clip_pct": 0.1535,
+          "snr_db": 8.49286679051363,
+          "cfo_hz": -7358.119155535038,
+          "sps": 47.0,
+          "ac_hits": 81,
+          "crc_ok": 72,
+          "crc8_fail": 2,
+          "crc16_fail": 7,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 72
+          }
+        },
+        {
+          "start_sec": 349.414009,
+          "stream": "jam",
+          "clip_pct": 0.3979,
+          "snr_db": 9.002933355814834,
+          "cfo_hz": -7321.243723116029,
+          "sps": 47.0,
+          "ac_hits": 81,
+          "crc_ok": 71,
+          "crc8_fail": 2,
+          "crc16_fail": 4,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 71
+          }
+        },
+        {
+          "start_sec": 375.647969,
+          "stream": "jam",
+          "clip_pct": 0.4994,
+          "snr_db": 8.65785430059206,
+          "cfo_hz": -7747.965483336913,
+          "sps": 47.0,
+          "ac_hits": 80,
+          "crc_ok": 71,
+          "crc8_fail": 1,
+          "crc16_fail": 6,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 71
+          }
+        },
+        {
+          "start_sec": 401.881928,
+          "stream": "jam",
+          "clip_pct": 0.4555,
+          "snr_db": 9.115208698969711,
+          "cfo_hz": -7571.207776716066,
+          "sps": 47.0,
+          "ac_hits": 82,
+          "crc_ok": 72,
+          "crc8_fail": 2,
+          "crc16_fail": 3,
+          "keys": [
+            "gS0Y6v"
+          ],
+          "cmds": {
+            "0x0A06": 72
+          }
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "directory": "raw_data_1_本场己方为红方",
+      "name": "raw_data.bin",
+      "relative_path": "raw_data_1_本场己方为红方/raw_data.bin",
+      "size_mb": 9845.5,
+      "duration_sec": 1290.469376,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 432200000,
+      "full_scale": 1.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 10,
+      "total_ac_hits": 882,
+      "total_crc_ok": 882,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [
+        "PAxlH8",
+        "WAeWf2"
+      ],
+      "decoded_cmd_counts": {
+        "0x0A06": 882
+      },
+      "snr_median_db": 12.03268612420252,
+      "snr_max_db": 12.308655535809699,
+      "cfo_min_khz": -20.91226576098831,
+      "cfo_max_khz": 29.111618050867577,
+      "sps_median": 52.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "decoded",
+      "note": "Full match 9.7 GB (16-window scan)",
+      "sample_decoded_windows": [
+        {
+          "start_sec": 268.20963,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.308655535809699,
+          "cfo_hz": -20277.204258334357,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "PAxlH8"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 349.016378,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.164693743154015,
+          "cfo_hz": -20820.28303425332,
+          "sps": 52.0,
+          "ac_hits": 89,
+          "crc_ok": 89,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "PAxlH8"
+          ],
+          "cmds": {
+            "0x0A06": 89
+          }
+        },
+        {
+          "start_sec": 429.823125,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.1924154233165,
+          "cfo_hz": -20650.942723343614,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "PAxlH8"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 510.629873,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.123272164623147,
+          "cfo_hz": -20774.630097272813,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "PAxlH8"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 591.43662,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.160882844391082,
+          "cfo_hz": -20912.26576098831,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "PAxlH8"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 914.663611,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.217007692943124,
+          "cfo_hz": -19019.3015998165,
+          "sps": 52.0,
+          "ac_hits": 89,
+          "crc_ok": 89,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "WAeWf2"
+          ],
+          "cmds": {
+            "0x0A06": 89
+          }
+        },
+        {
+          "start_sec": 995.470358,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 11.891980166785618,
+          "cfo_hz": -19982.531873429703,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "WAeWf2"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 1076.277106,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 11.942100083781892,
+          "cfo_hz": -19960.267354010226,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "WAeWf2"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 1157.083853,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.245806775024068,
+          "cfo_hz": -18936.740265267894,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "WAeWf2"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        },
+        {
+          "start_sec": 1237.890601,
+          "stream": "jam",
+          "clip_pct": 0.0,
+          "snr_db": 12.156912746401165,
+          "cfo_hz": -19051.700412416983,
+          "sps": 52.0,
+          "ac_hits": 88,
+          "crc_ok": 88,
+          "crc8_fail": 0,
+          "crc16_fail": 0,
+          "keys": [
+            "WAeWf2"
+          ],
+          "cmds": {
+            "0x0A06": 88
+          }
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "directory": "field_captures_20260521/radar_20260521_173535",
+      "name": "bo3_match_own_RED_vs_BLUE_20260521_173535.c64",
+      "relative_path": "field_captures_20260521/radar_20260521_173535/bo3_match_own_RED_vs_BLUE_20260521_173535.c64",
+      "size_mb": 5037.841796875,
+      "duration_sec": 264.128,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 16,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.391922428202289,
+      "snr_max_db": 2.511659807928583,
+      "cfo_min_khz": -10.10400200351546,
+      "cfo_max_khz": -4.540650470388005,
+      "sps_median": 121.875,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "Full match 5.0 GB low-gain 22 dB (16-window scan)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 22,
+      "directory": "field_captures_20260521",
+      "name": "scanner_selftest_blue_l1.c64",
+      "relative_path": "field_captures_20260521/scanner_selftest_blue_l1.c64",
+      "size_mb": 0.85693359375,
+      "duration_sec": 0.11232,
+      "sample_rate_hz": 1000000,
+      "center_freq_hz": 434920000,
+      "full_scale": 32768.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 10,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 10,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 90.0,
+      "snr_max_db": 90.0,
+      "cfo_min_khz": 0.0,
+      "cfo_max_khz": 0.0,
+      "sps_median": 52.0,
+      "max_clip_pct": 25.418447293447294,
+      "clip_alarm_windows": 1,
+      "status": "legacy_crc_mismatch",
+      "note": "Legacy May-2026 selftest (modbus CRC16, rejected by official DJI CRC16)",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 23,
+      "directory": "field_replay_20260521",
+      "name": "bo3_BLUE_L1_peak_005376_1s.c64",
+      "relative_path": "field_replay_20260521/bo3_BLUE_L1_peak_005376_1s.c64",
+      "size_mb": 19.073486328125,
+      "duration_sec": 1.0,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.467520851497311,
+      "snr_max_db": 2.467520851497311,
+      "cfo_min_khz": -15.546786468231469,
+      "cfo_max_khz": -15.546786468231469,
+      "sps_median": 129.25,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "1s low-gain 22 dB slice",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 24,
+      "directory": "field_replay_20260521",
+      "name": "bo3_BLUE_L1_peak_112128_1s.c64",
+      "relative_path": "field_replay_20260521/bo3_BLUE_L1_peak_112128_1s.c64",
+      "size_mb": 19.073486328125,
+      "duration_sec": 1.0,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.170835862341299,
+      "snr_max_db": 2.170835862341299,
+      "cfo_min_khz": -0.9865496778046072,
+      "cfo_max_khz": -0.9865496778046072,
+      "sps_median": 129.25,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "1s low-gain 22 dB slice",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 25,
+      "directory": "field_replay_20260521/radar_20260521_173535",
+      "name": "radar173535_BLUE_L1_peak_048448_1s.c64",
+      "relative_path": "field_replay_20260521/radar_20260521_173535/radar173535_BLUE_L1_peak_048448_1s.c64",
+      "size_mb": 19.073486328125,
+      "duration_sec": 1.0,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.314876262068645,
+      "snr_max_db": 2.314876262068645,
+      "cfo_min_khz": -4.224871615151147,
+      "cfo_max_khz": -4.224871615151147,
+      "sps_median": 117.75,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "1s low-gain 22 dB slice",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 26,
+      "directory": "field_replay_20260521/radar_20260521_173535",
+      "name": "radar173535_BLUE_L1_burst_013504_1s.c64",
+      "relative_path": "field_replay_20260521/radar_20260521_173535/radar173535_BLUE_L1_burst_013504_1s.c64",
+      "size_mb": 19.073486328125,
+      "duration_sec": 1.0,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.3662484182357773,
+      "snr_max_db": 2.3662484182357773,
+      "cfo_min_khz": -5.2635667041972045,
+      "cfo_max_khz": -5.2635667041972045,
+      "sps_median": 120.0,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "1s low-gain 22 dB slice",
+      "sample_decoded_windows": []
+    },
+    {
+      "idx": 27,
+      "directory": "field_replay_20260521/radar_20260521_173535",
+      "name": "radar173535_BLUE_L1_burst_030336_1s.c64",
+      "relative_path": "field_replay_20260521/radar_20260521_173535/radar173535_BLUE_L1_burst_030336_1s.c64",
+      "size_mb": 19.073486328125,
+      "duration_sec": 1.0,
+      "sample_rate_hz": 2500000,
+      "center_freq_hz": 434920000,
+      "full_scale": 2048.0,
+      "streams_checked": [
+        "jam"
+      ],
+      "windows_scanned": 1,
+      "windows_decoded": 0,
+      "total_ac_hits": 0,
+      "total_crc_ok": 0,
+      "total_crc8_fail": 0,
+      "total_crc16_fail": 0,
+      "decoded_keys": [],
+      "decoded_cmd_counts": {},
+      "snr_median_db": 2.3689149463769517,
+      "snr_max_db": 2.3689149463769517,
+      "cfo_min_khz": -12.308347137008445,
+      "cfo_max_khz": -12.308347137008445,
+      "sps_median": 129.25,
+      "max_clip_pct": 0.0,
+      "clip_alarm_windows": 0,
+      "status": "weak_signal",
+      "note": "1s low-gain 22 dB slice",
+      "sample_decoded_windows": []
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "benchmarks": [
+    {
+      "label": "RX_BLUE_ganrao_1",
+      "sample_rate_hz": 2000000,
+      "bandwidth_hz": 940000,
+      "stream_name": "jam",
+      "freq_offset_hz": 0.0,
+      "inband_psd_rmse_db": 3.4669767779025613,
+      "sir_real_db": 9.994889246407281,
+      "sir_sim_db": 6.942559274218777,
+      "sir_deviation_db": 3.052329972188504,
+      "snr_real_db": 14.4797780109579,
+      "snr_sim_db": 21.01396473736346,
+      "snr_diff_db": 6.534186726405558,
+      "cfo_real_hz": -40834.137965489266,
+      "cfo_sim_hz": -25319.391724926885,
+      "cfo_diff_hz": 15514.746240562381,
+      "sps_real": 104.0,
+      "sps_sim": 104.0,
+      "sps_diff": 0.0,
+      "per_real_pct": 0.0,
+      "per_sim_pct": 0.0,
+      "per_diff_pct": 0.0,
+      "decode_rate_real_pct": 100.0,
+      "decode_rate_sim_pct": 100.0,
+      "decoded_keys_real": [
+        "fcYqTC"
+      ],
+      "decoded_keys_sim": [
+        "fcYqTC"
+      ],
+      "decoded_cmds_real": {
+        "0x0A06": 35
+      },
+      "decoded_cmds_sim": {
+        "0x0A06": 25
+      },
+      "fitted_params": {
+        "coupling_loss_db": 11.683263869843072,
+        "noise_voltage": 0.09756302041590657,
+        "timing_epsilon": 1.0,
+        "cfo_applied_hz": -1464.84375,
+        "iq_amp_imbalance_db": 0.2,
+        "iq_phase_imbalance_deg": 1.0,
+        "adjacent_jsr_db": -999.0
+      }
+    },
+    {
+      "label": "RX_BLUE_ganrao_3",
+      "sample_rate_hz": 2000000,
+      "bandwidth_hz": 250000,
+      "stream_name": "jam",
+      "freq_offset_hz": 0.0,
+      "inband_psd_rmse_db": 5.7539652544921,
+      "sir_real_db": 6.637170829638813,
+      "sir_sim_db": 4.362538129707091,
+      "sir_deviation_db": 2.274632699931722,
+      "snr_real_db": 14.969222751619625,
+      "snr_sim_db": 25.9674752469013,
+      "snr_diff_db": 10.998252495281676,
+      "cfo_real_hz": -6747.055332802462,
+      "cfo_sim_hz": -6701.058751929384,
+      "cfo_diff_hz": 45.99658087307762,
+      "sps_real": 104.0,
+      "sps_sim": 104.0,
+      "sps_diff": 0.0,
+      "per_real_pct": 0.0,
+      "per_sim_pct": 0.0,
+      "per_diff_pct": 0.0,
+      "decode_rate_real_pct": 100.0,
+      "decode_rate_sim_pct": 100.0,
+      "decoded_keys_real": [
+        "fcYqTC"
+      ],
+      "decoded_keys_sim": [
+        "fcYqTC"
+      ],
+      "decoded_cmds_real": {
+        "0x0A06": 35
+      },
+      "decoded_cmds_sim": {
+        "0x0A06": 25
+      },
+      "fitted_params": {
+        "coupling_loss_db": 11.683263869843072,
+        "noise_voltage": 0.08974260132429218,
+        "timing_epsilon": 1.0,
+        "cfo_applied_hz": -1953.125,
+        "iq_amp_imbalance_db": 0.2,
+        "iq_phase_imbalance_deg": 1.0,
+        "adjacent_jsr_db": -999.0
+      }
+    },
+    {
+      "label": "blue_info_1M",
+      "sample_rate_hz": 1000000,
+      "bandwidth_hz": 540000,
+      "stream_name": "info",
+      "freq_offset_hz": 0.0,
+      "inband_psd_rmse_db": 4.875529333867287,
+      "sir_real_db": 15.711704253454693,
+      "sir_sim_db": -5.971484415348597,
+      "sir_deviation_db": 21.68318866880329,
+      "snr_real_db": 10.678221588930523,
+      "snr_sim_db": 23.494067766993826,
+      "snr_diff_db": 12.815846178063303,
+      "cfo_real_hz": -24042.78146286351,
+      "cfo_sim_hz": -23775.370070483565,
+      "cfo_diff_hz": 267.411392379945,
+      "sps_real": 47.0,
+      "sps_sim": 47.0,
+      "sps_diff": 0.0,
+      "per_real_pct": 5.714285714285708,
+      "per_sim_pct": 5.555555555555557,
+      "per_diff_pct": -0.15873015873015106,
+      "decode_rate_real_pct": 94.28571428571429,
+      "decode_rate_sim_pct": 94.44444444444444,
+      "decoded_keys_real": [],
+      "decoded_keys_sim": [],
+      "decoded_cmds_real": {
+        "0x0A01": 7,
+        "0x0A02": 8,
+        "0x0A03": 7,
+        "0x0A04": 7,
+        "0x0A05": 4
+      },
+      "decoded_cmds_sim": {
+        "0x0A01": 7,
+        "0x0A02": 7,
+        "0x0A03": 7,
+        "0x0A04": 7,
+        "0x0A05": 6
+      },
+      "fitted_params": {
+        "coupling_loss_db": 11.683263869843072,
+        "noise_voltage": 0.026373266515117278,
+        "timing_epsilon": 1.1063829787234043,
+        "cfo_applied_hz": -5615.234375,
+        "iq_amp_imbalance_db": 0.2,
+        "iq_phase_imbalance_deg": 1.0,
+        "adjacent_jsr_db": -999.0
+      }
+    },
+    {
+      "label": "RX_BLUE (2) [jam+1M]",
+      "sample_rate_hz": 2000000,
+      "bandwidth_hz": 940000,
+      "stream_name": "jam",
+      "freq_offset_hz": 1000000.0,
+      "inband_psd_rmse_db": 5.894640618808101,
+      "sir_real_db": 6.566890437523715,
+      "sir_sim_db": -0.8411797379005248,
+      "sir_deviation_db": 7.40807017542424,
+      "snr_real_db": 7.214086111789325,
+      "snr_sim_db": 6.440065437018861,
+      "snr_diff_db": -0.7740206747704645,
+      "cfo_real_hz": -106852.65948058612,
+      "cfo_sim_hz": -60256.4373274908,
+      "cfo_diff_hz": 46596.222153095325,
+      "sps_real": 104.0,
+      "sps_sim": 104.0,
+      "sps_diff": 0.0,
+      "per_real_pct": 93.75,
+      "per_sim_pct": 100.0,
+      "per_diff_pct": 6.25,
+      "decode_rate_real_pct": 6.25,
+      "decode_rate_sim_pct": 0.0,
+      "decoded_keys_real": [
+        "fcYqTC"
+      ],
+      "decoded_keys_sim": [],
+      "decoded_cmds_real": {
+        "0x0A06": 4
+      },
+      "decoded_cmds_sim": {},
+      "fitted_params": {
+        "coupling_loss_db": 11.683263869843072,
+        "noise_voltage": 0.09281650976272869,
+        "timing_epsilon": 1.0,
+        "cfo_applied_hz": 169433.59375,
+        "iq_amp_imbalance_db": 0.2,
+        "iq_phase_imbalance_deg": 1.0,
+        "adjacent_jsr_db": -4.0
+      }
+    }
+  ],
+  "phase_c_anc_openems": {
+    "condition_number_434mhz": 2.6777162972333315,
+    "estimated_phase_offset_rad": -1.613923232757892,
+    "suppression_gain_db": 16.416926761879385,
+    "sinr_before_db": -25.0,
+    "sinr_after_db": -8.583073238120615
+  },
+  "openems_s_params_ref": "rf_sim/em_openems/reports/venue_nearfield_s_params.json"
+}

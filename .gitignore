@@ -36,11 +36,20 @@ CMakeCache.txt
 *.h5
 openems_run/
 
-# Keep small baseline profiling reports tracked
+# Keep small baseline profiling and M3 simulation reports tracked
 !rf_sim/profiling/reports/
 !rf_sim/profiling/reports/*.json
 !rf_sim/profiling/reports/*.md
 !rf_sim/profiling/reports/*.png
+!rf_sim/em_openems/reports/
+!rf_sim/em_openems/reports/*.json
+!rf_sim/em_openems/reports/*.md
+!rf_sim/em_openems/reports/*.png
+!rf_sim/em_openems/reports/*.s2p
+!rf_sim/fitting/reports/
+!rf_sim/fitting/reports/*.json
+!rf_sim/fitting/reports/*.md
+!rf_sim/fitting/reports/*.png
 
 # OS / Editor
 .DS_Store

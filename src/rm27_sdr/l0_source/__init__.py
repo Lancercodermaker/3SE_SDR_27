@@ -10,7 +10,7 @@ from rm27_sdr.l0_source.base import (
     validate_ad9361_plan,
 )
 from rm27_sdr.l0_source.file_replay import FileReplaySource
-from rm27_sdr.l0_source.iio_ldsdr import LdsdrIioSource
+from rm27_sdr.l0_source.iio_ldsdr import LdsdrIioSource, read_ldsdr_temperatures
 from rm27_sdr.l0_source.profiles import RfProfile, load_rf_profile
 from rm27_sdr.l0_source.rf_sim_source import RfSimSource
 
@@ -26,5 +26,6 @@ __all__ = [
     "RfSimSource",
     "compute_iq_telemetry",
     "load_rf_profile",
+    "read_ldsdr_temperatures",
     "validate_ad9361_plan",
 ]

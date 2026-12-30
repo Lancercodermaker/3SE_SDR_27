@@ -74,47 +74,107 @@ class FileSinkTxBackend:
 
 
 class PlutoIioTxBackend:
-    """Lazy-loading Pluto/NanoSDR live TX backend with explicit arm-token safety."""
+    """Direct python3-libiio Pluto/NanoSDR live TX backend (works on 1R1T and TX-only units)."""
 
     def __init__(self, cfg: TxRequestConfig) -> None:
         validate_tx_request(cfg, dry_run=True, arm_token=None)
         self.cfg = cfg
-        self._device: Any = None
+        self._ctx: Any = None
+        self._phy: Any = None
+        self._txdev: Any = None
+        self._txbuf: Any = None
 
     def _connect(self) -> None:
-        if self._device is not None:
+        if self._ctx is not None:
             return
         try:
-            import adi  # type: ignore[import-not-found]
+            import iio  # type: ignore[import-not-found]
         except ImportError as exc:
-            raise RuntimeError("pyadi-iio ('adi') is not installed for live NanoSDR TX.") from exc
-        dev = adi.Pluto(uri=self.cfg.uri)
-        dev.sample_rate = int(self.cfg.sample_rate_hz)
-        dev.tx_lo = int(self.cfg.center_freq_hz)
-        dev.tx_hardwaregain_chan0 = float(self.cfg.gain_db)
-        dev.tx_rf_bandwidth = int(self.cfg.bandwidth_hz)
-        self._device = dev
+            raise RuntimeError("python3-libiio ('iio') is required for live NanoSDR TX.") from exc
+        ctx = iio.Context(self.cfg.uri)
+        phy = ctx.find_device("ad9361-phy")
+        txdev = ctx.find_device("cf-ad9361-dds-core-lpc")
+        if phy is None or txdev is None:
+            raise RuntimeError(f"AD936x TX devices not found at {self.cfg.uri}.")
+        self._ctx = ctx
+        self._phy = phy
+        self._txdev = txdev
 
-    def transmit(self, artifact: TxWaveformArtifact, *, dry_run: bool, arm_token: str | None) -> None:
+    def start_cyclic(
+        self,
+        artifact: TxWaveformArtifact,
+        *,
+        dry_run: bool,
+        arm_token: str | None,
+    ) -> None:
+        """Configure TX chain and start cyclic DMA transmission without blocking."""
         validate_tx_request(self.cfg, dry_run=dry_run, arm_token=arm_token)
         validate_iq_samples(artifact.samples)
         if dry_run:
             return
+        import iio  # type: ignore[import-not-found]
+
         self._connect()
-        codes = np.empty(artifact.samples.shape, dtype=np.complex64)
-        codes.real = np.rint(np.real(artifact.samples) * _PLUTO_IQ_FULL_SCALE).astype(np.int16)
-        codes.imag = np.rint(np.imag(artifact.samples) * _PLUTO_IQ_FULL_SCALE).astype(np.int16)
-        self._device.tx_cyclic_buffer = True
-        self._device.tx(codes)
+        tx_lo = self._phy.find_channel("altvoltage1", True)
+        if tx_lo is None:
+            raise RuntimeError("TX_LO (altvoltage1) not found on ad9361-phy.")
+        tx0 = self._phy.find_channel("voltage0", True)
+        if tx0 is None:
+            raise RuntimeError("TX voltage0 channel not found on ad9361-phy.")
+
+        # Set frequency, sample rate, bandwidth, and safe gain before enabling TX_LO
+        tx_lo.attrs["frequency"].value = str(int(self.cfg.center_freq_hz))
+        tx0.attrs["sampling_frequency"].value = str(int(self.cfg.sample_rate_hz))
+        tx0.attrs["rf_bandwidth"].value = str(int(self.cfg.bandwidth_hz))
+        tx0.attrs["hardwaregain"].value = f"{float(self.cfg.gain_db):.2f}"
+        if "powerdown" in tx_lo.attrs:
+            tx_lo.attrs["powerdown"].value = "0"
+
+        ch_i = self._txdev.find_channel("voltage0", True)
+        ch_q = self._txdev.find_channel("voltage1", True)
+        if ch_i is None or ch_q is None:
+            raise RuntimeError("TX DMA voltage0/voltage1 channels not found.")
+        ch_i.enabled = True
+        ch_q.enabled = True
+
+        samples = np.asarray(artifact.samples, dtype=np.complex64)
+        i_data = np.clip(np.rint(np.real(samples) * _PLUTO_IQ_FULL_SCALE), -32767, 32767).astype("<i2")
+        q_data = np.clip(np.rint(np.imag(samples) * _PLUTO_IQ_FULL_SCALE), -32767, 32767).astype("<i2")
+
+        self._txbuf = iio.Buffer(self._txdev, int(samples.size), True)
+        ch_i.write(self._txbuf, bytearray(i_data.tobytes()), raw=True)
+        ch_q.write(self._txbuf, bytearray(q_data.tobytes()), raw=True)
+        self._txbuf.push()
+
+    def transmit(self, artifact: TxWaveformArtifact, *, dry_run: bool, arm_token: str | None) -> None:
+        self.start_cyclic(artifact, dry_run=dry_run, arm_token=arm_token)
+        if dry_run:
+            return
         time.sleep(float(self.cfg.duration_s))
 
     def stop(self) -> None:
-        if self._device is None:
-            return
-        try:
-            self._device.tx_hardwaregain_chan0 = -89.75
-        finally:
-            self._device.tx_destroy_buffer()
+        if self._phy is not None:
+            try:
+                tx0 = self._phy.find_channel("voltage0", True)
+                if tx0 is not None and "hardwaregain" in tx0.attrs:
+                    tx0.attrs["hardwaregain"].value = "-89.75"
+                tx_lo = self._phy.find_channel("altvoltage1", True)
+                if tx_lo is not None and "powerdown" in tx_lo.attrs:
+                    tx_lo.attrs["powerdown"].value = "1"
+            except Exception:
+                pass
+        self._txbuf = None
+        if self._txdev is not None:
+            try:
+                for name in ("voltage0", "voltage1"):
+                    ch = self._txdev.find_channel(name, True)
+                    if ch is not None:
+                        ch.enabled = False
+            except Exception:
+                pass
+        self._txdev = None
+        self._phy = None
+        self._ctx = None
 
 
 def main(argv: list[str] | None = None) -> int:

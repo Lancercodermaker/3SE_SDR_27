@@ -74,6 +74,25 @@ class DdcBranchSpec:
     decimation: int = 1
     fir_stopband_db: float = 60.0
     rx_channel: int = 0
+    transition_hz: float | None = None
+
+
+def _configure_iio_phy(uri: str, *, rf_bandwidth_hz: int | None = None, tx_enabled: bool = True) -> None:
+    """Configure AD9361 attributes missing from GR 3.10 fmcomms2_source_fc32 via libiio."""
+    import iio  # type: ignore[import-not-found]
+
+    ctx = iio.Context(str(uri))
+    phy = ctx.find_device("ad9361-phy")
+    if phy is None:
+        return
+    if rf_bandwidth_hz is not None:
+        rx0 = phy.find_channel("voltage0", False)
+        if rx0 is not None and "rf_bandwidth" in rx0.attrs:
+            rx0.attrs["rf_bandwidth"].value = str(int(rf_bandwidth_hz))
+    if not tx_enabled:
+        tx_lo = phy.find_channel("altvoltage1", True)
+        if tx_lo is not None and "powerdown" in tx_lo.attrs:
+            tx_lo.attrs["powerdown"].value = "1"
 
 
 def design_channel_lpf_taps(
@@ -229,7 +248,14 @@ class WidebandParallelDdcFlowgraph:
             src = gr_iio.fmcomms2_source_fc32(self.iio_uri, ch_mask, int(buffer_size))
             src.set_frequency(int(plan.center_freq_hz - plan.lo_offset_hz))
             src.set_samplerate(int(plan.sample_rate_hz))
-            src.set_bandwidth(int(plan.rx_rf_bandwidth_hz))
+            if hasattr(src, "set_bandwidth"):
+                src.set_bandwidth(int(plan.rx_rf_bandwidth_hz))
+            else:
+                _configure_iio_phy(
+                    self.iio_uri,
+                    rf_bandwidth_hz=int(plan.rx_rf_bandwidth_hz),
+                    tx_enabled=plan.tx_enabled,
+                )
             for ch in plan.channels:
                 if ch.enabled:
                     src.set_gain_mode(ch.channel, ch.gain_control_mode)
@@ -261,6 +287,7 @@ class WidebandParallelDdcFlowgraph:
             taps = design_channel_lpf_taps(
                 self.sample_rate_hz,
                 cutoff_hz=cutoff,
+                transition_hz=spec.transition_hz,
                 stopband_db=spec.fir_stopband_db,
             )
             xlate = gr_filter.freq_xlating_fir_filter_ccf(
@@ -287,7 +314,14 @@ class WidebandParallelDdcFlowgraph:
         updated_taps: dict[str, int] = {}
         if self.source_type == "iio_ldsdr" and self._source_block is not None and self.rf_plan is not None:
             new_bw = int(l3_rx_rf_bandwidth_hz) if plan_cmd.narrow_bandwidth_active else int(self.rf_plan.rx_rf_bandwidth_hz)
-            self._source_block.set_bandwidth(new_bw)
+            if hasattr(self._source_block, "set_bandwidth"):
+                self._source_block.set_bandwidth(new_bw)
+            else:
+                _configure_iio_phy(
+                    self.iio_uri,
+                    rf_bandwidth_hz=new_bw,
+                    tx_enabled=self.rf_plan.tx_enabled,
+                )
 
         stopband = float(l3_fir_stopband_db if plan_cmd.narrow_bandwidth_active else 60.0)
         for spec in self.branches:
@@ -301,6 +335,7 @@ class WidebandParallelDdcFlowgraph:
             taps = design_channel_lpf_taps(
                 self.sample_rate_hz,
                 cutoff_hz=cutoff,
+                transition_hz=spec.transition_hz,
                 stopband_db=stopband,
             )
             self._ddc_blocks[spec.name].set_taps(taps)

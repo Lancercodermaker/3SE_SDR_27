@@ -18,6 +18,50 @@ from rm27_sdr.l0_source.base import (
 AD9361_FULL_SCALE = 2048.0
 
 
+def read_ldsdr_temperatures(uri: str = "ip:192.168.3.10") -> dict[str, float | None]:
+    """Read Zynq XADC and AD9361 die temperatures via a fresh read-only IIO context.
+
+    Safe to call from a telemetry thread while DMA streaming runs on a separate context.
+    """
+    import iio  # type: ignore[import-not-found]
+
+    zynq_c: float | None = None
+    ad9361_c: float | None = None
+    ctx = iio.Context(str(uri))
+    try:
+        xadc = ctx.find_device("xadc")
+        if xadc is not None:
+            tc = xadc.find_channel("temp0", False)
+            if tc is not None and {"raw", "offset", "scale"}.issubset(tc.attrs):
+                raw = float(tc.attrs["raw"].value)
+                offset = float(tc.attrs["offset"].value)
+                scale = float(tc.attrs["scale"].value)
+                zynq_c = round((raw + offset) * scale / 1000.0, 2)
+        phy = ctx.find_device("ad9361-phy")
+        if phy is not None:
+            tp = phy.find_channel("temp0", False)
+            if tp is not None and "input" in tp.attrs:
+                ad9361_c = round(float(tp.attrs["input"].value) / 1000.0, 2)
+    finally:
+        del ctx
+    return {"zynq_temp_c": zynq_c, "ad9361_temp_c": ad9361_c}
+
+
+def _resolve_iq_channels(rxdev: Any, ch_idx: int) -> tuple[Any | None, Any | None]:
+    """Resolve AD9361 I/Q scan channels across Pluto/LDSDR libiio naming styles.
+
+    Some firmware builds expose `voltage{ch}_i`/`voltage{ch}_q`, while LDSDR rev3.1
+    (`v0.38`) exposes `voltage0`/`voltage1` (RX1 I/Q) and `voltage2`/`voltage3` (RX2 I/Q).
+    """
+    ch_i = rxdev.find_channel(f"voltage{ch_idx}_i", False)
+    ch_q = rxdev.find_channel(f"voltage{ch_idx}_q", False)
+    if ch_i is not None and ch_q is not None:
+        return ch_i, ch_q
+    ch_i = rxdev.find_channel(f"voltage{2 * ch_idx}", False)
+    ch_q = rxdev.find_channel(f"voltage{2 * ch_idx + 1}", False)
+    return ch_i, ch_q
+
+
 class LdsdrIioSource(IqSource):
     """AD9361 2R2T IIO source enforcing shared RX LO and independent gains.
 
@@ -88,10 +132,11 @@ class LdsdrIioSource(IqSource):
         self.apply_rf_plan(self._plan)
         for ch_idx in (0, 1):
             is_enabled = any(ch.channel == ch_idx and ch.enabled for ch in self._plan.channels)
-            for suffix in ("i", "q"):
-                ch = self._rxdev.find_channel(f"voltage{ch_idx}_{suffix}", False)
-                if ch is not None:
-                    ch.enabled = is_enabled
+            ch_i, ch_q = _resolve_iq_channels(self._rxdev, ch_idx)
+            if ch_i is not None:
+                ch_i.enabled = is_enabled
+            if ch_q is not None:
+                ch_q.enabled = is_enabled
         self._rxbuf = iio.Buffer(self._rxdev, self._buffer_size, False)
         self._sample_index = 0
 
@@ -103,8 +148,9 @@ class LdsdrIioSource(IqSource):
         cols: list[np.ndarray] = []
         tels = []
         for ch_idx in enabled:
-            ch_i = self._rxdev.find_channel(f"voltage{ch_idx}_i", False)
-            ch_q = self._rxdev.find_channel(f"voltage{ch_idx}_q", False)
+            ch_i, ch_q = _resolve_iq_channels(self._rxdev, ch_idx)
+            if ch_i is None or ch_q is None:
+                raise RuntimeError(f"RX{ch_idx + 1} I/Q DMA channels not found on {self._uri}.")
             raw_i = np.frombuffer(ch_i.read(self._rxbuf), dtype=np.int16).astype(np.float32)
             raw_q = np.frombuffer(ch_q.read(self._rxbuf), dtype=np.int16).astype(np.float32)
             c = raw_i + 1j * raw_q
@@ -143,6 +189,10 @@ class LdsdrIioSource(IqSource):
         lo_ch = self._phy.find_channel("altvoltage0", True)
         if lo_ch is not None:
             lo_ch.attrs["frequency"].value = str(int(plan.center_freq_hz - plan.lo_offset_hz))
+        if not plan.tx_enabled:
+            tx_lo = self._phy.find_channel("altvoltage1", True)
+            if tx_lo is not None and "powerdown" in tx_lo.attrs:
+                tx_lo.attrs["powerdown"].value = "1"
         rx0 = self._phy.find_channel("voltage0", False)
         if rx0 is not None:
             rx0.attrs["sampling_frequency"].value = str(int(plan.sample_rate_hz))
